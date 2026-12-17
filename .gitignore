@@ -21,3 +21,6 @@ Thumbs.db
 
 # Large datasets
 MoveDB/data/
+
+# Old HTML version
+movie-website/
